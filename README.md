@@ -8,6 +8,8 @@ Local-first AI systems, agent tooling, and software R&D.
 
 - [bcp-code-planogram](https://github.com/brasicompany/bcp-code-planogram)  
   A token-efficient code map for LLM agents, plus a code planogram for humans.
+- [vertical-semaphore](https://github.com/brasicompany/vertical-semaphore)  
+  A tiny SwiftUI control for vertical macOS traffic lights and custom window chrome.
 
 ## Current focus
 
