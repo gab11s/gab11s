@@ -6,7 +6,7 @@ Local-first AI systems, agent tooling, and software R&D.
 
 ## Public work
 
-- [bcp-code-planogram](https://github.com/gab11s/bcp-code-planogram)  
+- [bcp-code-planogram](https://github.com/brasicompany/bcp-code-planogram)  
   A token-efficient code map for LLM agents, plus a code planogram for humans.
 
 ## Current focus
@@ -18,5 +18,5 @@ Local-first AI systems, agent tooling, and software R&D.
 
 ## Notes
 
-- Brasico organization migration is planned.
-- Public work starts here and will expand from this profile until the org is ready.
+- Public work now lives under the `brasicompany` organization.
+- This profile remains the founder layer while the main public surface moves to the org.
